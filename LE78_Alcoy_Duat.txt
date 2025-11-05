@@ -1,0 +1,41 @@
+#include <stdio.h>
+
+int main()
+{
+    int elementNumber;
+    printf("\nEnter number of elements in the array: ");
+    scanf("%d", &elementNumber);
+    
+    int arr[elementNumber];
+    printf("Enter %d elements:\n", elementNumber);
+    for(int i = 0; i < elementNumber; i++){
+        scanf("%d", &arr[i]);
+    }
+    
+    int largestNumber = arr[0];
+    for(int i = 1; i < elementNumber; i++) {
+        if(arr[i] > largestNumber) {
+            largestNumber = arr[i];
+        }
+    }
+    
+    printf("\nThe largest element in the array is: %d", largestNumber);
+
+    char str[100];
+    int i, total = 0;
+
+    printf("Enter a string: ");
+    gets(str); 
+
+    printf("Enter a string: ");
+    gets(str); 
+
+    for(i = 0; str[i] != '\0'; i++) {
+        if(str[i]=='a' || str[i]=='e' || str[i]=='i' || str[i]=='o' || str[i]=='u' ||
+           str[i]=='A' || str[i]=='E' || str[i]=='I' || str[i]=='O' || str[i]=='U') {
+            total++;
+        }
+    }
+
+    printf("The number of vowels in the string is: %d\n", total);
+}
